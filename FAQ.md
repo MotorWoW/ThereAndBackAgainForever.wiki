@@ -40,21 +40,10 @@ better at it.
 Every character you've logged in with the addon on and `/reload`ed. Their names sit above the Zones
 list; click one to see the map as that character.
 
-### What happened to the overlay?
-
-1.8 could put the map over the game. It didn't work well on niri, and the map is meant for a screen of
-its own beside the game, so 1.9 took it out. Its key and launcher entry now just show or hide the map.
-
 ### Does it work on macOS?
-
-Not yet. The map runs on Qt, so it could; nobody has tried.
+The map runs on Qt, so it's possible but I don't use mac and have no way to test a mac release.
 
 ### Is my data shared?
 
 No. It stays in the map's folder (`~/.local/share/tabaf` on Linux, `%LOCALAPPDATA%\tabaf` on Windows)
 and the game's own SavedVariables.
-
-### What does the name mean?
-
-*There and Back Again* is Bilbo's book: a hobbit's walk across the map and home again. The logo is the
-Loop Road.
